@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Sans Fan Game</title>
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: monospace;
+  overflow: hidden;
+}
+#game {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(90deg);
+}
+#text {
+  margin-bottom: 10px;
+}
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+<div id="game">
+  <div id="text">오 새로운 날에 너가 왔구나.. Fall into hell.</div>
+  <div>
+    <button onclick="attack()">공격</button>
+    <button onclick="defend()">방어</button>
+    <button onclick="item()">아이템</button>
+  </div>
+</div>
+
+<script>
+let hp = 20
